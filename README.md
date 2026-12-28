@@ -13,9 +13,9 @@ Each pixel is an node in a resistor network, with neighboring pixels joined by c
 
 ## 3. field.py and simulate compute the magnetic field from the current
 Fourier-space Biot-Savart at standoff $d$:
-$$
-B_z(\mathbf k) = \frac{\mu_0}{2} k e^{-k d} g(\mathbf k), B_x = -\frac{i k_x}{k} B_z, B_y = -\frac{i k_y}{k} B_z,
-$$
+
+$$B_z(\mathbf k) = \frac{\mu_0}{2} k e^{-k d} g(\mathbf k), B_x = -\frac{i k_x}{k} B_z, B_y = -\frac{i k_y}{k} B_z,$$
+
 which should be accurate enough, at least for the toy layouts. Noise is the limiting factor.
 
 <img width="400" alt="3_field_Bz" src="https://github.com/user-attachments/assets/0e30cf33-d6d1-40c2-9e19-c2725915e5d1"  />
